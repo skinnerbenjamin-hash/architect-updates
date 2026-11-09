@@ -30,6 +30,7 @@ sudo chown -R "$USER_NAME:$USER_NAME" "$ARCH_DIR"
 
 echo "==> Recording customer: $CUSTOMER"
 echo "$CUSTOMER" | sudo tee /etc/architect-customer >/dev/null
+echo "$CUSTOMER" | sudo -u "$USER_NAME" tee "$ARCH_DIR/customer.txt" >/dev/null
 
 echo "==> Fetching manifest"
 MAN=$(curl -sSL --fail "$REPO_RAW/manifest.json")
