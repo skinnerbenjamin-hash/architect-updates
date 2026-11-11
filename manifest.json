@@ -1,6 +1,6 @@
 {
-  "version": "1.8.7",
-  "url": "https://raw.githubusercontent.com/skinnerbenjamin-hash/architect-updates/main/cut-1.8.7.html",
-  "sha256": "33f773751b67a2f06f675f9bb18b3a3b842d6e9ab4c909c3b3e3d824fb1f7faa",
-  "notes": "v1.8.7 (built on 1.8.6): Scorpion black/white/orange UI, icon tabs, numbered steps, sticky Cut button; piece border cut on Text/Logo is OFF by default (toggle, remembered per device); shape pictures in Job Planner picker and window list. Includes 1.8.6 preview fix (Quick Cut/Job Planner no longer mirrored). Cut output unchanged."
+  "version": "1.8.8",
+  "url": "https://raw.githubusercontent.com/skinnerbenjamin-hash/architect-updates/main/cut-1.8.8.html",
+  "sha256": "834cf3ebced5dc2bc6b23cf9cf73b86c7f212d05d0037ed6e6ceea9a4549f21d",
+  "notes": "v1.8.8 (built on 1.8.7): daily anonymous usage check-in (shop name, version, opens, cuts; no customer/job data); customer quote sheet phone/email fields no longer overflow on narrow screens. Cut output unchanged."
 }
